@@ -1,0 +1,5 @@
+# 编译产物与个人配置不入库
+DeskClock.exe
+clock.ini
+_build/
+*.spec
